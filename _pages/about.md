@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: 劉俊廷 · Postdoctoral Researcher, <a href="https://whitemanlab.org/people/">Whiteman Lab</a> (UC Berkeley) · <a href="https://lsrf.org/current-fellows/">LSRF Fellow</a>
+subtitle: 劉俊廷 · Molecular chemical ecologist
 
 profile:
   align: right
@@ -33,8 +33,8 @@ latest_posts:
 }
 </style>
 
-I am Jack Chun-Ting Liu (劉俊廷), a Postdoctoral Researcher in the [Whiteman Lab](https://whitemanlab.org/people/) at the University of California, Berkeley, and a [Life Sciences Research Foundation (LSRF) Fellow](https://lsrf.org/current-fellows/). I received my PhD in Chemistry from Stanford University (2025), where I trained in [Prof. Elizabeth Sattely's lab](https://www.sattelylab.org/) and subsequently served as a postdoctoral researcher in the Department of Chemical Engineering. Prior to Stanford, I earned a Bachelor of Science in Biology and Chemistry from the Massachusetts Institute of Technology (MIT) after beginning my undergraduate studies in the Department of Chemistry at National Taiwan University (NTU).
+Hi, I'm Jack. I study how butterflies make and use chemicals, whether to avoid being eaten or to find a mate. I'm a postdoc in the [Whiteman Lab](https://whitemanlab.org/people/) at UC Berkeley and a [Life Sciences Research Foundation Fellow](https://lsrf.org/current-fellows/).
 
-In the [Sattely Lab](https://www.sattelylab.org/) at Stanford, my research focused on elucidating and reconstituting complex plant natural product biosynthetic pathways using multi-omics analysis, organic synthesis, mass spectrometry, and heterologous expression. In the biosynthesis of paclitaxel (Taxol), I chemically synthesized and heterologously produced early pathway intermediates, engineered cytochrome P450 expression to improve pathway yields three-fold, and—together with colleagues using single-cell transcriptomics—discovered and characterized eight missing proteins to reconstitute a 20-enzyme pathway to late-stage Taxol precursors in heterologous hosts. I also helped elucidate a biosynthetic pathway involving more than 20 enzymes for limonoids, a class of furan-containing triterpenoids, providing new perspectives on enzymatic mechanisms in plant biosynthesis.
+I came to butterflies through plant chemistry. For my PhD at Stanford, I worked with [Beth Sattely](https://www.sattelylab.org/) on how plants build complicated molecules, including the anticancer drug Taxol and the limonoids found in citrus. Now I ask similar questions about insects, and you can read about [my two current projects here](/projects/). Before Stanford, I studied biology and chemistry at MIT, after starting college at National Taiwan University.
 
-Prior to my doctoral work, I conducted undergraduate research characterizing a non-canonical calcium-dependent aromatic amino acid decarboxylase in psilocybin biosynthesis and engineering halogenated quinoline production in Prof. Jing-Ke Weng's lab at the Whitehead Institute; investigating a promiscuous PLP-dependent C–C bond-forming enzyme and fungal natural product biosynthesis in Prof. Yi Tang's lab at UCLA; characterizing bacterial terpene gene clusters by 2D NMR in Prof. Jon Clardy's lab at Harvard Medical School; and synthesizing a CDK2 inhibitor precursor in Prof. Alan Armstrong's lab at Imperial College London. My work combines mass spectrometry (LC-MS/MS, GC-MS, and targeted/untargeted metabolomics), 1D/2D NMR, organic synthesis, protein crystallography, enzymology, and multi-omics bioinformatics. Honors include the 2025 Poster Award at the Bryan Miller Memorial Symposium, the MIT Department of Chemistry Research Award, the MIT Undergraduate Research Award (Merck Prize), and a Gold Medal at the 2015 International Chemistry Olympiad (IChO).
+I grew up in Taiwan. Outside the lab, I ride my bike ([Strava](https://www.strava.com/athletes/24023373)), record the wildlife I come across ([iNaturalist](https://www.inaturalist.org/people/jackliu629)), and look after two cats and a few pet beetles.

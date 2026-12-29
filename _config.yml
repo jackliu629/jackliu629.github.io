@@ -7,13 +7,13 @@ first_name: Jack Chun-Ting
 middle_name:
 last_name: Liu
 contact_note: >
-  Feel free to reach out via email or connect on Google Scholar, ORCID, LinkedIn, or GitHub.
+  Email is the best way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Academic website of Jack Chun-Ting Liu (劉俊廷), Postdoctoral Researcher in the Whiteman Lab at UC Berkeley and LSRF Fellow (PhD in Chemistry, Stanford University).
+  Jack Chun-Ting Liu (劉俊廷) is a molecular chemical ecologist and LSRF Fellow in the Whiteman Lab at UC Berkeley, studying how butterflies make and use chemicals.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Jack Chun-Ting Liu, chemical biology, natural product biosynthesis, Taxol, paclitaxel, limonoids, Stanford Chemistry, academic website
+keywords: Jack Chun-Ting Liu, chemical ecology, butterflies, pyrrolizidine alkaloids, pheromones, osmeterium, terpenes, natural product biosynthesis, Taxol, limonoids, Whiteman Lab, UC Berkeley
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
@@ -233,7 +233,6 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
   - readme_preview/
@@ -682,21 +681,3 @@ third_party_libraries:
 # -----------------------------------------------------------------------------
 # Get external JSON data
 # -----------------------------------------------------------------------------
-
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
-
-jsonresume:
-  - basics
-  - work
-  - education
-  - publications
-  - projects
-  - volunteer
-  - awards
-  - certificates
-  - skills
-  - languages
-  - interests
-  - references
