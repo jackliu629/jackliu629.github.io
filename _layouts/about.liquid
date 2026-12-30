@@ -13,6 +13,9 @@ layout: default
       {% else %}
         {{ site.title }}
       {% endif %}
+      {% if page.chinese_name %}
+        <span class="name-zh" lang="zh-Hant">{{ page.chinese_name }}</span>
+      {% endif %}
     </h1>
     <p class="desc">{{ page.subtitle }}</p>
   </header>

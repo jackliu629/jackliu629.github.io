@@ -2,7 +2,8 @@
 layout: about
 title: about
 permalink: /
-subtitle: <span class="name-zh" lang="zh-Hant">劉俊廷</span> · Molecular chemical ecologist
+chinese_name: 劉俊廷
+subtitle: Molecular chemical ecologist
 
 profile:
   align: right

@@ -205,19 +205,21 @@ html[data-theme="dark"] {
   margin-bottom: 1.5rem;
 }
 
-// Chinese name: Noto Serif TC (SIL Open Font License), cut down to the three characters used
+// Chinese name: LXGW WenKai TC (SIL Open Font License), cut down to the three characters used
 @font-face {
-  font-family: "Noto Serif TC Name";
-  src: url("../fonts/noto-serif-tc-name.woff2") format("woff2");
-  font-weight: 600;
+  font-family: "LXGW WenKai TC Name";
+  src: url("../fonts/lxgw-wenkai-tc-name.woff2") format("woff2");
+  font-weight: 400;
   font-display: swap;
 }
 
 .name-zh {
-  font-family: "Noto Serif TC Name", "Noto Serif TC", "Songti TC", PMingLiU, serif;
-  font-size: 1.3em;
-  font-weight: 600;
-  letter-spacing: 0.08em;
+  font-family: "LXGW WenKai TC Name", "LXGW WenKai TC", "BiauKai", "DFKai-SB", serif;
+  font-size: 0.85em;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  margin-left: 0.3em;
+  white-space: nowrap;
 }
 
 // Publication filter and numbering
