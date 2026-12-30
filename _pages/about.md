@@ -33,8 +33,8 @@ latest_posts:
 }
 </style>
 
-Hi, I'm Jack. I study how butterflies make and use chemicals, whether to avoid being eaten or to find a mate. I'm a postdoc in the [Whiteman Lab](https://whitemanlab.org/people/) at UC Berkeley and a [Life Sciences Research Foundation Fellow](https://lsrf.org/current-fellows/).
+Hi, I'm Jack. I study how butterflies make and use chemicals, whether to avoid being eaten or to find a mate. I'm a postdoc in the [Whiteman Lab](https://whitemanlab.org/people/) at UC Berkeley and a [Simons Foundation International fellow of the Life Sciences Research Foundation](https://lsrf.org/current-fellows/). 
 
-I came to butterflies through plant chemistry. For my PhD at Stanford, I worked with [Beth Sattely](https://www.sattelylab.org/) on how plants build complicated molecules, including the anticancer drug Taxol and the limonoids found in citrus. Now I ask similar questions about insects, and you can read about [my two current projects here](/projects/). Before Stanford, I studied biology and chemistry at MIT, after starting college at National Taiwan University.
+I came to butterflies through plant chemistry. For my PhD at Stanford, I worked with [Beth Sattely](https://www.sattelylab.org/) on how plants build complicated molecules, including the anticancer drug Taxol and the limonoids found in citrus. Now I ask similar questions about insects, and you can read about [my two current projects here](/projects/). Before Stanford, I majored in biology and chemistry at MIT and did undergrad research with [Jing-Ke Weng](https://wenglab.net/).
 
-I grew up in Taiwan. Outside the lab, I ride my bike ([Strava](https://www.strava.com/athletes/24023373)), record the wildlife I come across ([iNaturalist](https://www.inaturalist.org/people/jackliu629)), and look after two cats and a few pet beetles.
+I grew up on the beautiful island of Taiwan. Outside the lab, I ride my bike ([Strava](https://www.strava.com/athletes/24023373)), record the wildlife I come across ([iNaturalist](https://www.inaturalist.org/people/jackliu629)), and look after my two cats and a few pet beetles.
