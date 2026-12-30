@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Named a 2026 Life Sciences Research Foundation Fellow, sponsored by the Simons Foundation International. <a href="https://mcb.berkeley.edu/news-and-events/department-news/three-mcb-postdocs-named-lsrf-fellows">Read the announcement from Berkeley MCB</a>.
+Started my fellowship with the Life Sciences Research Foundation, sponsored by the Simons Foundation International. <a href="https://mcb.berkeley.edu/news-and-events/department-news/three-mcb-postdocs-named-lsrf-fellows">Read the announcement from Berkeley MCB</a>.

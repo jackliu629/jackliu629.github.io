@@ -7,7 +7,7 @@ first_name: Jack Chun-Ting
 middle_name:
 last_name: Liu
 contact_note: >
-  Email is the best way to reach me.
+  Email is the best way to reach me. Click the envelope to copy my address.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Jack Chun-Ting Liu (劉俊廷) is a molecular chemical ecologist and LSRF Fellow in the Whiteman Lab at UC Berkeley, studying how butterflies make and use chemicals.
 footer_text: >
@@ -35,7 +35,7 @@ repo_theme_dark: dark # https://github.com/stats-organization/github-stats-exten
 # `user@host` and no `mailto:` for harvesters to scrape, and clicking one copies
 # it to the clipboard instead of opening a mail client.
 # See "Protecting email addresses from scrapers" in docs/CUSTOMIZE.md.
-protect_email: false
+protect_email: true
 
 # Off by default: the free public github-profile-trophy instance is disabled
 # (its Vercel deployment answers HTTP 402 / DEPLOYMENT_DISABLED), so every trophy
@@ -97,7 +97,7 @@ al_folio:
 navbar_fixed: true
 footer_fixed: true
 search_enabled: true
-socials_in_search: true
+socials_in_search: false # search would embed the email address in every page
 posts_in_search: false
 bib_search: true
 
