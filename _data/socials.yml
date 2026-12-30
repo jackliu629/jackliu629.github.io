@@ -1,7 +1,7 @@
 # this file contains the social media links and usernames of the author
 # the socials will be displayed in the order they are defined here
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
-email: ctliu@berkeley.edu # your email address
+email: ctliu%40berkeley.edu # keep the @ written as %40 so scrapers of this public file miss it; the site decodes it
 github_username: jackliu629 # your GitHub username
 scholar_userid: 47dZAKcAAAAJ # your Google Scholar ID
 orcid_id: 0000-0003-3996-5064 # your ORCID ID
