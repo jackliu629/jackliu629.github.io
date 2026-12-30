@@ -69,12 +69,10 @@ layout: default
     {% if page.social %}
       <div class="social">
         {% capture social_icons %}{% social_links %}{% endcapture %}
+        {% assign icon_attributes = " title='Email'" %}
+        {% capture clean_attributes %}" title="Copy email address" aria-label="Copy email address{% endcapture %}
         <div class="contact-icons">
-          {{
-            social_icons
-            | al_email_protect_html
-            | replace: "class=\"al-email-protect title='Email'\"", 'class="al-email-protect" title="Copy email address" aria-label="Copy email address"'
-          }}
+          {{ social_icons | al_email_protect_html | replace_first: icon_attributes, clean_attributes }}
         </div>
 
         <div class="contact-note">{{ site.contact_note }}</div>
