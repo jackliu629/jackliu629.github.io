@@ -114,6 +114,10 @@ html[data-theme="dark"] {
   color: #ffffff;
 }
 
+.navbar.navbar-light .navbar-brand {
+  font-weight: 700;
+}
+
 .navbar.navbar-light .navbar-brand .font-weight-bold {
   color: inherit !important;
 }
@@ -192,6 +196,61 @@ html[data-theme="dark"] {
 
 .post article .project-card h2 {
   color: var(--global-text-color);
+}
+
+.construction-note {
+  border: 2px dashed var(--site-orange);
+  border-radius: 8px;
+  padding: 0.75rem 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+// Chinese name: Noto Serif TC (SIL Open Font License), cut down to the three characters used
+@font-face {
+  font-family: "Noto Serif TC Name";
+  src: url("../fonts/noto-serif-tc-name.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+.name-zh {
+  font-family: "Noto Serif TC Name", "Noto Serif TC", "Songti TC", PMingLiU, serif;
+  font-size: 1.3em;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+// Publication filter and numbering
+.pub-filter {
+  margin-top: 1rem;
+
+  button {
+    border: 2px solid var(--global-theme-color);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--global-theme-color);
+    cursor: pointer;
+    margin-right: 0.5rem;
+    padding: 0.25rem 1rem;
+
+    &[aria-pressed="true"] {
+      background: var(--global-theme-color);
+      color: var(--global-bg-color);
+      font-weight: 700;
+    }
+  }
+}
+
+.pub-number {
+  color: var(--global-theme-color);
+  font-weight: 700;
+}
+
+.first-author-only {
+  ol.bibliography > li:not(.is-first-author),
+  h2.bibliography:not(:has(+ ol > .is-first-author:not(.unloaded))) {
+    display: none;
+  }
 }
 
 // News list

@@ -1,13 +1,15 @@
 ---
 layout: default
 ---
-{% comment %} Local override of al_folio_core about.liquid (v1.0.15): the social links pass through al_email_protect_html so the built page holds no plain email address. {% endcomment %}
+{% comment %} Local override of al_folio_core about.liquid (v1.0.15): the social links pass through al_email_protect_html so the built page holds no plain email address, and the title sets the first and last names in bold. {% endcomment %}
 <div class="post">
   <header class="post-header">
     <h1 class="post-title">
       {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
+        {% assign given_names = site.first_name | split: ' ' %}
+        <span class="font-weight-bold">{{ given_names | first }}</span>
+        {{ given_names | slice: 1, 9 | join: ' ' }}
+        <span class="font-weight-bold">{{ site.last_name }}</span>
       {% else %}
         {{ site.title }}
       {% endif %}

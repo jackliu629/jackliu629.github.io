@@ -7,6 +7,8 @@ nav: true
 nav_order: 1
 ---
 
+<p class="construction-note"><i class="fa-solid fa-person-digging" aria-hidden="true"></i> <strong>Under construction.</strong> More details are on the way.</p>
+
 <div class="project-card project-milkweed" markdown="1">
 
 ## How milkweed butterflies turn a toxin into perfume
