@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Peer-reviewed publications in reversed chronological order. († indicates co-first author.)
+description: Peer-reviewed papers, newest first. † marks co-first authors.
 nav: true
 nav_order: 2
 ---

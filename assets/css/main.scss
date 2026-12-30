@@ -1,0 +1,224 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{site.max_width | default: "930px"}}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+/*******************************************************************************
+ * Site colors
+ * Accents come from the Okabe-Ito palette, chosen to stay distinguishable with
+ * common forms of color blindness. Color is never the only cue: links are
+ * underlined, the active page is bold and underlined, and badges carry text.
+ ******************************************************************************/
+
+:root {
+  --site-blue: #0072b2;
+  --site-orange: #e69f00;
+  --site-green: #009e73;
+  --site-vermillion: #d55e00;
+  --site-purple: #cc79a7;
+  --site-nav-bg: #0b3c5d;
+  --site-gold: #ffc44d;
+  --site-icon-alt: #a84800;
+  --site-blue-tint: #e8f3fa;
+  --site-orange-tint: #fdf3dc;
+
+  --global-theme-color: #0068a3;
+  --global-hover-color: #a84800;
+  --global-code-bg-color: #e8f3fa;
+  --global-footer-bg-color: #0b3c5d;
+  --global-footer-text-color: #e8f3fa;
+  --global-footer-link-color: #ffffff;
+}
+
+html[data-theme="dark"] {
+  --site-nav-bg: #0a2a40;
+  --site-blue-tint: #12324a;
+  --site-orange-tint: #3a2c0c;
+  --site-icon-alt: #ffc44d;
+
+  --global-bg-color: #0f1c26;
+  --global-card-bg-color: #162a38;
+  --global-text-color: #e6edf2;
+  --global-text-color-light: #a9b8c4;
+  --global-theme-color: #7cc7f2;
+  --global-hover-color: #ffc44d;
+  --global-footer-bg-color: #0a2a40;
+  --global-footer-text-color: #e6edf2;
+  --global-footer-link-color: #ffffff;
+}
+
+// Navigation bar
+.navbar {
+  background-color: var(--site-nav-bg);
+  border-bottom: 4px solid var(--site-orange);
+  opacity: 1;
+}
+
+.navbar.navbar-light .navbar-brand,
+.navbar.navbar-light .navbar-nav .nav-item .nav-link,
+#light-toggle,
+#search-toggle {
+  color: #ffffff;
+}
+
+.navbar.navbar-light .navbar-brand:hover,
+.navbar.navbar-light .navbar-nav .nav-item .nav-link:hover,
+#light-toggle:hover,
+#search-toggle:hover {
+  color: var(--site-gold);
+}
+
+.navbar.navbar-light .navbar-nav .nav-item.active > .nav-link {
+  color: var(--site-gold);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+.navbar-toggler .icon-bar {
+  background-color: #ffffff;
+}
+
+.fa-half-sun-moon::before,
+.fa-half-sun-moon::after {
+  color: #ffffff;
+}
+
+.navbar.navbar-light .navbar-brand .font-weight-bold {
+  color: inherit !important;
+}
+
+// Page header
+.post .post-header {
+  background: linear-gradient(100deg, var(--site-blue-tint), var(--site-orange-tint));
+  border-left: 8px solid var(--site-blue);
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+
+  .desc,
+  .post-description {
+    color: var(--global-text-color);
+    margin-bottom: 0;
+  }
+}
+
+.post article h2 {
+  color: var(--global-theme-color);
+
+  a {
+    color: inherit;
+  }
+}
+
+.post article p a,
+.news-list a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.profile img {
+  border-bottom: 8px solid var(--site-orange);
+}
+
+// Contact icons
+.social .contact-icons a {
+  color: var(--global-theme-color);
+
+  i::before {
+    color: inherit;
+  }
+
+  &:nth-child(even) {
+    color: var(--site-icon-alt);
+  }
+
+  &:hover {
+    color: var(--global-hover-color);
+  }
+}
+
+// Project cards
+.project-card {
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem 0.5rem;
+  margin-bottom: 1.5rem;
+
+  h2 {
+    margin-top: 0;
+    font-size: 1.6rem;
+  }
+}
+
+.project-milkweed {
+  background-color: var(--site-orange-tint);
+  border-left: 8px solid var(--site-orange);
+}
+
+.project-swallowtail {
+  background-color: var(--site-blue-tint);
+  border-left: 8px solid var(--site-blue);
+}
+
+.post article .project-card h2 {
+  color: var(--global-text-color);
+}
+
+// News list
+.news-list {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    border-left: 6px solid var(--site-green);
+    padding: 0.25rem 0 0.25rem 1rem;
+    margin-bottom: 1.25rem;
+  }
+
+  li:nth-child(4n + 2) {
+    border-color: var(--site-orange);
+  }
+
+  li:nth-child(4n + 3) {
+    border-color: var(--site-blue);
+  }
+
+  li:nth-child(4n + 4) {
+    border-color: var(--site-purple);
+  }
+
+  time {
+    display: block;
+    font-weight: 700;
+  }
+}

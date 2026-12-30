@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Completed my PhD in Chemistry at Stanford University and began as a Postdoctoral Researcher in <a href="https://www.sattelylab.org/">Prof. Elizabeth Sattely's lab</a> in the Department of Chemical Engineering at Stanford.
+Finished my PhD in Chemistry at Stanford and stayed on as a postdoc in <a href="https://www.sattelylab.org/">Beth Sattely's lab</a>.

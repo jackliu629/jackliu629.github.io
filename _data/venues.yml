@@ -1,27 +1,27 @@
 "Nature":
   url: https://www.nature.com/
-  color: "#0b3d91"
+  color: "#0068a3"
 
 "Science":
   url: https://www.science.org/
-  color: "#990000"
+  color: "#a84800"
 
 "Nat. Commun.":
   url: https://www.nature.com/ncomms/
-  color: "#1b6ca8"
+  color: "#0b3c5d"
 
 "JACS":
   url: https://pubs.acs.org/journal/jacsat
-  color: "#b45309"
+  color: "#7a5200"
 
 "ACS Chem. Biol.":
   url: https://pubs.acs.org/journal/acbcct
-  color: "#0f766e"
+  color: "#00694d"
 
 "ACS Synth. Biol.":
   url: https://pubs.acs.org/journal/asbcd6
-  color: "#047857"
+  color: "#8f3f6b"
 
 "ChemBioChem":
   url: https://chemistry-europe.onlinelibrary.wiley.com/journal/14397633
-  color: "#6d28d9"
+  color: "#4a4a4a"
