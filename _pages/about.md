@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: 劉俊廷 · Molecular chemical ecologist
+subtitle: <span class="name-zh" lang="zh-Hant">劉俊廷</span> · Molecular chemical ecologist
 
 profile:
   align: right
@@ -33,7 +33,7 @@ latest_posts:
 }
 </style>
 
-Hi, I'm Jack. I study how butterflies make and use chemicals, whether to avoid being eaten or to find a mate. I'm a postdoc in the [Whiteman Lab](https://whitemanlab.org/people/) at UC Berkeley and a [Simons Foundation International fellow of the Life Sciences Research Foundation](https://lsrf.org/current-fellows/). 
+Hi, I'm Jack. I study how butterflies make and use chemicals, whether to avoid being eaten or to find a mate. I'm a postdoc in the [Whiteman Lab](https://whitemanlab.org/people/) at UC Berkeley and a [Simons Foundation International fellow of the Life Sciences Research Foundation](https://lsrf.org/current-fellows/).
 
 I came to butterflies through plant chemistry. For my PhD at Stanford, I worked with [Beth Sattely](https://www.sattelylab.org/) on how plants build complicated molecules, including the anticancer drug Taxol and the limonoids found in citrus. Now I ask similar questions about insects, and you can read about [my two current projects here](/projects/). Before Stanford, I majored in biology and chemistry at MIT and did undergrad research with [Jing-Ke Weng](https://wenglab.net/).
 
